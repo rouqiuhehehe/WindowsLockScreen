@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+    <DisplayName>WindowsLockScreen.exe</DisplayName>
+    <Description>WindowsLockScreen.exe安装程序</Description>
+    <Version>1.0.0-1</Version>
+    <ReleaseDate>2025/01/03</ReleaseDate>
+    <Default>true</Default>
+    <Script>installscript.qs</Script>
+</Package>

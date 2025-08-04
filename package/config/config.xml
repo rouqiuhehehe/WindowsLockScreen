@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Installer>
+    <Name>WindowsLockScreen</Name>
+    <Version>1.0.0</Version>
+    <Title>程序安装向导</Title>
+    <Publisher>burzum</Publisher>
+    <!-- Directory name is used in component.xml -->
+    <StartMenuDir>WindowsLockScreen</StartMenuDir>
+    <TargetDir>@HomeDir@/WindowsLockScreen</TargetDir>
+</Installer>

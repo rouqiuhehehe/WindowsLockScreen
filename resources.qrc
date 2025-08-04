@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Filosofem.ico</file>
+        <file>Filosofem2.ico</file>
+        <file>Filosofem.png</file>
+    </qresource>
+    <qresource prefix="/language">
+        <file>mylang.qm</file>
+    </qresource>
+</RCC>
